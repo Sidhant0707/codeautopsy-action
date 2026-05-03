@@ -1,0 +1,20 @@
+name: "CodeAutopsy Architecture Sync"
+description: "Automatically analyzes your codebase and injects a dependency graph into your README."
+author: "Sidhant Kumar"
+
+inputs:
+  github_token:
+    description: "GitHub token for updating the README"
+    required: true
+  api_endpoint:
+    description: "The CodeAutopsy API endpoint"
+    required: false
+    default: "https://codeautopsy.app/api/analyze"
+
+runs:
+  using: "node20"
+  main: "dist/index.js"
+
+branding:
+  icon: "git-merge"
+  color: "indigo"
